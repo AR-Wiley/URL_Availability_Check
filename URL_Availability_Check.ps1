@@ -5,8 +5,7 @@ $url = @("https://www.example.com",
 
 $method = "Head"
 
- 
- function Website_Monitor {
+function Website_Monitor {
 
    param (
       [array]$url,
